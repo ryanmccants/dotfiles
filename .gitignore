@@ -1,5 +1,6 @@
 # Ignore local machine-specific config overrides
 .config/hypr/local.conf
+.config/hypr/local.lua
 .config/nvim/lua/config/local.lua
 .zshrc.local
 .zshenv.local

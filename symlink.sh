@@ -77,6 +77,7 @@ link_file "$DOTFILES_DIR/.ssh/config" "$HOME/.ssh/config"
 
 # Config Directory Files
 link_file "$DOTFILES_DIR/.config/starship.toml" "$HOME/.config/starship.toml"
+link_file "$DOTFILES_DIR/.config/hypr/hyprland.lua" "$HOME/.config/hypr/hyprland.lua"
 link_file "$DOTFILES_DIR/.config/hypr/hyprland.conf" "$HOME/.config/hypr/hyprland.conf"
 link_file "$DOTFILES_DIR/.config/waybar/config.jsonc" "$HOME/.config/waybar/config.jsonc"
 link_file "$DOTFILES_DIR/.config/waybar/style.css" "$HOME/.config/waybar/style.css"
@@ -88,6 +89,7 @@ link_file "$DOTFILES_DIR/.config/ghostty/config" "$HOME/.config/ghostty/config"
 link_file "$DOTFILES_DIR/.config/nvim" "$HOME/.config/nvim"
 
 # --- Initialize Local Overrides ---
+init_local_file "$DOTFILES_DIR/.config/hypr/local.lua.example" "$HOME/.config/hypr/local.lua"
 init_local_file "$DOTFILES_DIR/.config/hypr/local.conf.example" "$HOME/.config/hypr/local.conf"
 init_local_file "$DOTFILES_DIR/.config/nvim/lua/config/local.lua.example" "$HOME/.config/nvim/lua/config/local.lua"
 init_local_file "$DOTFILES_DIR/.zshrc.local.example" "$HOME/.zshrc.local"
