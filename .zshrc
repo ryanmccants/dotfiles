@@ -13,16 +13,11 @@ compinit
 # End of lines added by compinstall
 
 eval "$(starship init zsh)"
-export PATH="$PATH:$(go env GOBIN):$(go env GOPATH)/bin"
+# PATH lives in shell/path.sh, sourced from .zshenv.
 
 alias k=kubectl
 alias vim=nvim
 [[ $commands[kubectl] ]] && source <(kubectl completion zsh)
-
-
-# Added by Antigravity CLI installer
-export PATH="/home/ryan/.local/bin:$PATH"
-export PATH="/home/ryan/.local/bin:$PATH"
 
 # Load machine-specific configuration if it exists
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
