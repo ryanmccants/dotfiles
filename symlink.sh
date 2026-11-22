@@ -84,6 +84,9 @@ link_file "$DOTFILES_DIR/.config/waybar/style.css" "$HOME/.config/waybar/style.c
 link_file "$DOTFILES_DIR/.config/rofi/config.rasi" "$HOME/.config/rofi/config.rasi"
 link_file "$DOTFILES_DIR/.config/ghostty/config" "$HOME/.config/ghostty/config"
 
+# Scripts on PATH (~/.local/bin, from shell/path.sh)
+link_file "$DOTFILES_DIR/bin/docker-credential-op" "$HOME/.local/bin/docker-credential-op"
+
 # Neovim (Link the whole directory recursively or the directory itself)
 # LazyVim has many files, symlinking the folder is cleanest
 link_file "$DOTFILES_DIR/.config/nvim" "$HOME/.config/nvim"
@@ -93,6 +96,8 @@ init_local_file "$DOTFILES_DIR/.config/hypr/local.lua.example" "$HOME/.config/hy
 init_local_file "$DOTFILES_DIR/.config/hypr/local.conf.example" "$HOME/.config/hypr/local.conf"
 init_local_file "$DOTFILES_DIR/.config/nvim/lua/config/local.lua.example" "$HOME/.config/nvim/lua/config/local.lua"
 init_local_file "$DOTFILES_DIR/.zshrc.local.example" "$HOME/.zshrc.local"
+# Docker rewrites config.json itself, so it's seeded once rather than linked
+init_local_file "$DOTFILES_DIR/.docker/config.json.example" "$HOME/.docker/config.json"
 
 echo "=========================================="
 echo " Symlink deployment complete!"
