@@ -137,6 +137,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("blueman-applet")
     hl.exec_cmd("udiskie --smart-tray &")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("hypridle")
     hl.exec_cmd('hyprctl hyprpaper preload ""; hyprctl hyprpaper wallpaper ",rgb(2b303b)"')
 end)
 
